@@ -80,7 +80,7 @@ go install github.com/galaxy-io/gnat/cmd/gnat@latest
 ### Brew
 
 ```bash
-brew install galaxy-io/tap/gnat
+brew install --cask galaxy-io/tap/gnat
 ```
 
 ### Build Locally
